@@ -1,0 +1,317 @@
+@charset "utf-8";
+
+*{ 
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.5;
+    font-family:  Avenir, 'Helvetica Neue', Helvetica, Arial, 'Hiragino Sans',
+    'ヒラギノ角ゴシック', YuGothic, 'Yu Gothic', 'メイリオ', Meiryo,
+    'ＭＳ Ｐゴシック', 'MS PGothic', sans-serif;
+}
+
+
+/* ヘッダーに関する記述 */
+#top{
+    font-size: 25px; 
+    font-weight: bold;
+}
+
+.site-subtitle {
+font-size: 16px;
+}
+
+header {
+  position: relative;
+  display: flex;
+  align-items: center;  
+  border-bottom: 2px solid #ffffff;
+}
+
+.nav1 {
+ display: flex;
+ list-style: none; /* ・を消す */
+ gap: 24px;        /* リンク同士の間隔 */
+ margin: 0;
+ padding: 0;
+}
+
+nav {
+  margin-left: auto;
+}
+
+.nav1 a {
+  color: inherit;        /* 親要素の文字色に合わせる（別色にしたい場合は #333 など） */
+  text-decoration: none; /* 下線を消す */
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+h2{
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+/* メインページに関する記述 */
+.main-visual {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 24 / 9; /* 縦横比を固定して高さを抑える */
+  object-fit: cover;    /* 比率が変わっても歪ませずに切り抜く */
+  margin: 0 auto;
+  height: auto;
+}
+
+.newsbox{
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 5px 10px;
+    border: 1px;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.newstitle{
+    font-weight: bold;
+}
+
+.newslist{
+    padding: 0 16px;
+    margin: 0;
+}
+
+.cardlist {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* PCでは3列並び */
+  gap: 24px; /* カード同士の隙間 */
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  height: 100%;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.cardlist a {
+  color: inherit;        /* 親要素の文字色に合わせる（別色にしたい場合は #333 など） */
+  text-decoration: none; /* 下線を消す */
+}
+
+.abouts{
+  max-width: 680px;   /* 読みやすい横幅の上限を決める（長文なら600〜750px前後が読みやすい） */
+  margin: 0 auto;     /* 要素自体を左右中央に寄せる */
+  text-align: left;   /* 中の文字は左揃えにする */
+}
+
+header,footer {
+  background-color: #0083c9; /* 背景色（例：落ち着いた濃紺） */
+  color: #ffffff;            /* 文字色 */
+  padding: 10px 24px;        /* 内側の余白 */
+}
+
+
+/* フッターに関する記述 */
+footer{
+    margin-top: 20px;
+}
+
+.footer-top{
+    display: flex;
+    margin-top: 40px;
+}
+
+.nav2{
+    margin-left: auto;
+    list-style: disc;
+}
+
+.nav2 a{
+     color: inherit;        /* 親要素の文字色に合わせる（別色にしたい場合は #333 など） */
+    text-decoration: none; /* 下線を消す */
+}
+
+.footer-top h3 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 8px;
+  }
+
+ .footer-top nav {
+  margin-top: 40px; /* 「h3の高さ + h3下の余白」に合わせて数値を微調整 */
+}
+
+small{
+    display: block;       /* インラインからブロック要素に変える */
+  text-align: center;   /* 文字を中央揃えにする */}
+
+.mainarticle{
+  display: flex;
+  max-width: 800px;
+  padding: 10px;
+  margin:0 auto;
+  gap: 10px;
+}
+
+/* 記事ページに関する記述 */
+.articleimg{
+  width: 100%;    /* 画像の横幅を指定 */
+  max-width: 500px;
+  height: auto;    /* 縦横比を維持して自動縮小 */
+  flex-shrink: 0;  /* 画像が押し潰されないようにする */  
+}
+
+.mainarticle-title{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.articletime {
+  text-align: right;
+}
+
+.spot-info {
+  width: 100%;
+  margin: 24px auto;
+  border-collapse: collapse;
+  max-width: 800px;
+}
+
+.spot-info th,
+.spot-info td {
+  padding: 5px 5px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+  font-size: 16px;
+}
+
+.spot-info th {
+  width: 110px;
+  font-weight: bold;
+  background-color: #f5f9fc;
+}
+
+/* スマホ幅（768px以下）では1列にする */
+@media (max-width: 768px) {
+  .cardlist {
+    grid-template-columns: 1fr;
+  }
+
+  header{
+    height: 56px;
+  }
+
+  #top{
+    font-size: 16px; 
+    font-weight: bold;
+}
+
+.site-subtitle {
+font-size: 15px;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #ffffff; /* ヘッダー背景色 #42b1e9 に合わせて白 */
+  }
+
+  /* 追加：スマホの通常時はナビゲーションを隠す */
+  header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #0083c9;
+    margin-left: 0;
+    z-index: 10;
+  }
+
+  /* 追加：横並びを縦並びに切り替え */
+  .nav1 {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav1 a {
+    display: block;
+    padding: 12px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  /* 追加：チェックが入ったときだけナビゲーションを表示 */
+  .nav-toggle:checked ~ nav {
+    display: block;
+  }
+
+  .mainarticle {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .articleimg {
+    max-width: 100%;
+    width: 100%;
+    flex-shrink: 1;
+  }
+
+  .spot-info th,
+  .spot-info td {
+    display: block;
+    width: 100%;
+  }
+
+  .spot-info th {
+    padding-bottom: 4px;
+    border-bottom: none;
+  }
+
+  .spot-info td {
+    padding-top: 4px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-top nav {
+    margin-top: 0; /* 以前あった margin-top: 40px を打ち消す */
+    margin-left: 0;
+  }
+}
+
