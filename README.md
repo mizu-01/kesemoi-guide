@@ -2,7 +2,7 @@
 宮城県気仙沼市の観光スポットや地元で親しまれている飲食店を紹介する、自主制作の地域ガイドサイトです。
 
 **公開URL（GitHub Pages）：**  
-https://mizu-01.github.io/ kesemoi-gude/
+https://mizu-01.github.io/kesemoi-guide/index.html
 ---
 
 ## 制作の目的
